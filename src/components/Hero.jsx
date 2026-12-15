@@ -89,8 +89,8 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.42 }}
           >
             {stats.map((item, i) => (
-              <div className="stat" key={item.value} style={{ '--accent': STAT_COLORS[i] }}>
-                <div className="stat__value">{item.value}</div>
+              <div className="stat" key={i} style={{ '--accent': STAT_COLORS[i] }}>
+                <div className="stat__value">{t(item.value)}</div>
                 <div className="stat__label">{t(item.label)}</div>
               </div>
             ))}

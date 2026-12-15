@@ -22,36 +22,36 @@ export const profile = {
     en: [
       'I have spent five years in backend, but I started writing C++ firmware for biometric devices used by Colombian government entities. Coming from hardware left me a useful obsession: assume everything fails — the network, the provider, the device — and design for that.',
       'At Zebrands I build the services that move logistics for México and Brasil. My job is that a shipping label still gets created when FedEx takes eight seconds to answer, that a queue does not jam in the middle of Buen Fin, and that when something breaks it shows up on a dashboard before a customer reports it.',
-      'I work in Python and TypeScript, and for the past year with Claude and Cursor inside the engineering cycle — not to write code for me, but to explore designs, document decisions as ADRs and debug faster. I would rather ship a simple architecture someone else can maintain than an elegant one only I understand.',
+      'I work in Python and TypeScript, and for the past year with Claude Code and Cursor inside the engineering cycle — not to write code for me, but to explore designs, document decisions as ADRs and debug faster. I would rather ship a simple architecture someone else can maintain than an elegant one only I understand.',
     ],
     es: [
       'Llevo cinco años en backend, pero empecé escribiendo firmware en C++ para dispositivos biométricos de entidades del Estado colombiano. Venir del hardware me dejó una obsesión útil: asumir que todo falla —la red, el proveedor, el dispositivo— y diseñar para eso.',
       'En Zebrands construyo los servicios que mueven la logística de México y Brasil. Mi trabajo es que una guía se genere aunque FedEx tarde ocho segundos en responder, que una cola no se atore en pleno Buen Fin y que cuando algo se rompe se vea en un tablero antes de que lo reporte un cliente.',
-      'Trabajo con Python y TypeScript, y desde hace un año con Claude y Cursor dentro del ciclo de ingeniería: no para que escriban el código por mí, sino para explorar diseños, documentar decisiones en ADRs y depurar más rápido. Prefiero una arquitectura simple que otro pueda mantener antes que una elegante que sólo yo entienda.',
+      'Trabajo con Python y TypeScript, y desde hace un año con Claude Code y Cursor dentro del ciclo de ingeniería: no para que escriban el código por mí, sino para explorar diseños, documentar decisiones en ADRs y depurar más rápido. Prefiero una arquitectura simple que otro pueda mantener antes que una elegante que sólo yo entienda.',
     ],
   },
 }
 
 export const stats = [
   {
+    value: { en: '15 min/day', es: '15 min/día' },
+    label: {
+      en: 'To commit retail delivery dates, down from ~22 h a week',
+      es: 'Para comprometer fechas de entrega a retail, antes ~22 h por semana',
+    },
+  },
+  {
+    value: '65% → ~90%',
+    label: {
+      en: 'Production orders run in the planned sequence',
+      es: 'Órdenes de producción ejecutadas en la secuencia planeada',
+    },
+  },
+  {
     value: '18,500+',
     label: {
       en: 'Packages/year automated through carrier APIs',
       es: 'Paquetes/año automatizados vía APIs de paqueterías',
-    },
-  },
-  {
-    value: '40%',
-    label: {
-      en: 'Fewer manual errors after the integration',
-      es: 'Menos errores manuales tras la integración',
-    },
-  },
-  {
-    value: '45,000+',
-    label: {
-      en: 'Cart additions in a year via the 3D planner',
-      es: 'Adiciones al carrito en un año con el planificador 3D',
     },
   },
 ]
@@ -81,6 +81,27 @@ export const cases = [
     tags: ['Python', 'FastAPI', 'REST APIs', 'Celery', 'RabbitMQ'],
   },
   {
+    metric: '65% → ~90%',
+    unit: { en: 'production orders in planned sequence', es: 'órdenes de producción en secuencia planeada' },
+    title: { en: 'Order promising for retail', es: 'Promesa de órdenes para retail' },
+    tone: 'acid',
+    body: {
+      en: 'Design and implementation of the order-promising system for retail customers in Palantir Foundry, plus visual tools to control manufacturing plans.',
+      es: 'Diseño e implementación del sistema de promesa de órdenes para clientes retail en Palantir Foundry, y herramientas gráficas para controlar los planes de manufactura.',
+    },
+    impact: {
+      en: [
+        '~22 h/week of inventory and capacity analysis → 15 min/day',
+        'Production orders in planned sequence: 65% → ~90%',
+      ],
+      es: [
+        '~22 h/semana de análisis de inventario y capacidad → 15 min/día',
+        'Órdenes en secuencia planeada: 65% → ~90%',
+      ],
+    },
+    tags: ['Palantir Foundry', 'Supply chain', 'Manufacturing'],
+  },
+  {
     metric: '45,000+',
     unit: { en: 'cart additions / year', es: 'adiciones al carrito / año' },
     title: { en: '3D planner for e-commerce', es: 'Planificador 3D para e-commerce' },
@@ -104,8 +125,8 @@ export const cases = [
     title: { en: 'Auth at scale & internal tooling', es: 'Autenticación a escala y herramientas internas' },
     tone: 'violet',
     body: {
-      en: 'Helped build a scalable authentication system and an internal reviews manager, plus performance work on high-traffic APIs during peak events like Buen Fin.',
-      es: 'Participé en un sistema de autenticación escalable y un gestor interno de reseñas, además de optimizar APIs de alto tráfico en picos como el Buen Fin.',
+      en: 'Helped build a scalable authentication system and an internal reviews manager, worked on the e-commerce promotions calculation, plus performance work on high-traffic APIs during peak events like Buen Fin.',
+      es: 'Participé en un sistema de autenticación escalable y un gestor interno de reseñas, trabajé en el cálculo de promociones del e-commerce, además de optimizar APIs de alto tráfico en picos como el Buen Fin.',
     },
     impact: {
       en: [
@@ -118,6 +139,46 @@ export const cases = [
       ],
     },
     tags: ['FastAPI', 'Flask', 'Kubernetes', 'Grafana', 'Prometheus'],
+  },
+]
+
+// Extractos textuales de recomendaciones en LinkedIn (originales en español).
+export const testimonials = [
+  {
+    author: 'Pablo Estéfano Arroyo Garrido',
+    role: 'Sr. AI Product Manager · Zebrands',
+    tone: 'cyan',
+    quote: {
+      es: 'Diseñó y lanzó el MVP que conectó nuestro WMS con FedEx. Automatizó el procesamiento de 18,500 paquetes, redujo los errores manuales en un 40% […] Muchos desarrolladores se quedan en el papel, en el código; Natalia hace que las cosas sucedan, y que sucedan bien.',
+      en: 'She designed and launched the MVP that connected our WMS with FedEx. She automated the processing of 18,500 packages, cut manual errors by 40% […] Many developers stay on paper, in the code; Natalia makes things happen, and makes them happen well.',
+    },
+  },
+  {
+    author: 'José Luis Hernández Pantoja',
+    role: 'PM/PO · Zebrands',
+    tone: 'acid',
+    quote: {
+      es: 'Redujo el análisis de inventarios y capacidades para comprometer fechas de entrega a clientes retail de cerca de 22 horas a la semana a solo 15 minutos al día, y llevó el porcentaje de órdenes de producción ejecutadas en la secuencia planeada de 65% a cerca de 90%.',
+      en: 'She cut the inventory and capacity analysis used to commit delivery dates to retail customers from about 22 hours a week to just 15 minutes a day, and raised the share of production orders executed in the planned sequence from 65% to nearly 90%.',
+    },
+  },
+  {
+    author: 'Mauricio Giadach',
+    role: 'CTO · Zebrands',
+    tone: 'magenta',
+    quote: {
+      es: 'Natalia es una ingeniera muy versátil, capaz de adaptarse a diferentes tipos de proyectos: muy técnicos y de bajo nivel o muy cercanos al negocio.',
+      en: 'Natalia is a very versatile engineer, able to adapt to very different kinds of projects: highly technical and low-level, or very close to the business.',
+    },
+  },
+  {
+    author: 'Bernardo Laing',
+    role: 'Senior Software Engineer · Change.org',
+    tone: 'violet',
+    quote: {
+      es: 'La he visto liderar proyectos complejos, desde el levantamiento, análisis, e implementación. Tiene excelentes habilidades desarrollando en Python, y en diseño de software.',
+      en: 'I have seen her lead complex projects, from requirements gathering and analysis to implementation. She has excellent Python development and software design skills.',
+    },
   },
 ]
 
@@ -151,7 +212,7 @@ export const stages = [
     stage: { en: 'Quality & observability', es: 'Calidad y observabilidad' },
     tone: 'acid',
     note: { en: 'Testing, monitoring, AI tooling', es: 'Pruebas, monitoreo, herramientas de IA' },
-    skills: ['Pytest', 'Jest', 'Grafana', 'Prometheus', 'Loki', 'Claude / Cursor'],
+    skills: ['Pytest', 'Jest', 'Grafana', 'Prometheus', 'Loki', 'Claude Code / Cursor'],
     core: ['Pytest', 'Grafana'],
   },
 ]
@@ -170,7 +231,7 @@ export const experience = [
         'E-commerce innovation: developed a 3D planner integrated with Planner Studio, live and converting within 13 days of launch and reaching 45,000+ cart additions in a year.',
         'System stability: helped build a scalable authentication system (33,000+ new users/year) and an internal reviews manager that replaced recurring manual work.',
         'Performance: optimized high-traffic APIs with FastAPI and Flask, using Celery and RabbitMQ for heavy asynchronous workloads during peak events like Buen Fin.',
-        'AI-enhanced workflow: integrated Claude into the engineering cycle for rapid prototyping, automated documentation (ADRs) and system design, reducing planning time and accelerating delivery.',
+        'AI-enhanced workflow: integrated Claude Code into the engineering cycle for rapid prototyping, automated documentation (ADRs) and system design, reducing planning time and accelerating delivery.',
         'Designed and optimized PostgreSQL, MariaDB and MongoDB databases; containerized services with Docker and deployed through Kubernetes and ArgoCD.',
         'Improved observability with Grafana, Prometheus and Loki, and built automated tests with Pytest and Jest.',
         'Designed data pipelines, datasets and business logic in Palantir Foundry to support B2B operations.',
@@ -180,7 +241,7 @@ export const experience = [
         'Innovación en e-commerce: desarrollé un planificador 3D integrado con Planner Studio, en producción y convirtiendo a los 13 días del lanzamiento, con más de 45,000 adiciones al carrito en un año.',
         'Estabilidad del sistema: participé en un sistema de autenticación escalable (33,000+ usuarios nuevos/año) y en un gestor interno de reseñas que reemplazó trabajo manual recurrente.',
         'Rendimiento: optimicé APIs de alto tráfico con FastAPI y Flask, usando Celery y RabbitMQ para cargas asíncronas pesadas en picos como el Buen Fin.',
-        'Flujo asistido por IA: integré Claude al ciclo de ingeniería para prototipado rápido, documentación automatizada (ADRs) y diseño de sistemas, reduciendo el tiempo de planeación y acelerando la entrega.',
+        'Flujo asistido por IA: integré Claude Code al ciclo de ingeniería para prototipado rápido, documentación automatizada (ADRs) y diseño de sistemas, reduciendo el tiempo de planeación y acelerando la entrega.',
         'Diseñé y optimicé bases de datos PostgreSQL, MariaDB y MongoDB; contenericé servicios con Docker y desplegué con Kubernetes y ArgoCD.',
         'Mejoré la observabilidad con Grafana, Prometheus y Loki, y construí pruebas automatizadas con Pytest y Jest.',
         'Diseñé pipelines de datos, datasets y lógica de negocio en Palantir Foundry para soportar operaciones B2B.',

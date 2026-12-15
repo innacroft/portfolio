@@ -4,6 +4,7 @@ import Nav from './components/Nav.jsx'
 import Hero from './components/Hero.jsx'
 import Marquee from './components/Marquee.jsx'
 import Cases from './components/Cases.jsx'
+import Testimonials from './components/Testimonials.jsx'
 import About from './components/About.jsx'
 import Stack from './components/Stack.jsx'
 import Tour from './components/Tour.jsx'
@@ -22,6 +23,7 @@ export default function App() {
           <Hero />
           <Marquee />
           <Cases />
+          <Testimonials />
           <About />
           <Stack />
           <Tour />

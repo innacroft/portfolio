@@ -4,7 +4,7 @@ import { cases } from '../data/cv.js'
 import { useI18n } from '../i18n/index.jsx'
 import { ui } from '../i18n/ui.js'
 
-const TONES = { cyan: 'var(--cyan)', magenta: 'var(--magenta)', violet: 'var(--violet)' }
+export const TONES = { cyan: 'var(--cyan)', magenta: 'var(--magenta)', violet: 'var(--violet)', acid: 'var(--acid)' }
 
 export default function Cases() {
   const { t } = useI18n()
