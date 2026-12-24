@@ -145,8 +145,6 @@ export const cases = [
 // Extractos textuales de recomendaciones en LinkedIn (originales en español).
 export const testimonials = [
   {
-    author: 'Pablo Estéfano Arroyo Garrido',
-    role: 'Sr. AI Product Manager · Zebrands',
     tone: 'cyan',
     quote: {
       es: 'Diseñó y lanzó el MVP que conectó nuestro WMS con FedEx. Automatizó el procesamiento de 18,500 paquetes, redujo los errores manuales en un 40% […] Muchos desarrolladores se quedan en el papel, en el código; Natalia hace que las cosas sucedan, y que sucedan bien.',
@@ -154,8 +152,6 @@ export const testimonials = [
     },
   },
   {
-    author: 'José Luis Hernández Pantoja',
-    role: 'PM/PO · Zebrands',
     tone: 'acid',
     quote: {
       es: 'Redujo el análisis de inventarios y capacidades para comprometer fechas de entrega a clientes retail de cerca de 22 horas a la semana a solo 15 minutos al día, y llevó el porcentaje de órdenes de producción ejecutadas en la secuencia planeada de 65% a cerca de 90%.',
@@ -163,8 +159,6 @@ export const testimonials = [
     },
   },
   {
-    author: 'Mauricio Giadach',
-    role: 'CTO · Zebrands',
     tone: 'magenta',
     quote: {
       es: 'Natalia es una ingeniera muy versátil, capaz de adaptarse a diferentes tipos de proyectos: muy técnicos y de bajo nivel o muy cercanos al negocio.',
@@ -172,8 +166,6 @@ export const testimonials = [
     },
   },
   {
-    author: 'Bernardo Laing',
-    role: 'Senior Software Engineer · Change.org',
     tone: 'violet',
     quote: {
       es: 'La he visto liderar proyectos complejos, desde el levantamiento, análisis, e implementación. Tiene excelentes habilidades desarrollando en Python, y en diseño de software.',
@@ -344,8 +336,8 @@ export const education = [
 export const certifications = [
   {
     title: {
-      en: 'Winning team — Avaya CPaaS Hackathon (virtual wallet solution)',
-      es: 'Equipo ganador — Hackathon CPaaS de Avaya (billetera virtual)',
+      en: 'Winning team — Avaya CPaaS Hackathon, virtual wallet solution (2020)',
+      es: 'Equipo ganador — Hackathon CPaaS de Avaya, billetera virtual (2020)',
     },
     org: 'Avaya',
   },

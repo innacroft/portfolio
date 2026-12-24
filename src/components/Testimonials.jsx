@@ -22,17 +22,12 @@ export default function Testimonials() {
 
         <div className="cases">
           {testimonials.map((q, i) => (
-            <Reveal key={q.author} delay={i * 0.08}>
+            <Reveal key={q.tone} delay={i * 0.08}>
               <figure className="case" style={{ '--tone': TONES[q.tone] }}>
                 <blockquote className="quote">
                   “{t(q.quote)}”
                 </blockquote>
-                <figcaption className="quote__author">
-                  <b>{q.author}</b>
-                  <span>{q.role}</span>
-                  <span>{t(ui.testimonials.relation)}</span>
-                  {translated && <span>{translated}</span>}
-                </figcaption>
+                {translated && <figcaption className="quote__author">{translated}</figcaption>}
               </figure>
             </Reveal>
           ))}

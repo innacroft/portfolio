@@ -556,11 +556,9 @@ section { position: relative; padding: 110px 0; }
 
 /* recomendaciones: reutilizan .cases/.case */
 .quote { font-size: 1rem; line-height: 1.6; color: var(--text); margin-bottom: 22px; }
-.quote__author { margin-top: auto; }
-.quote__author b { display: block; font-family: var(--font-display); text-transform: uppercase; color: var(--tone); }
-.quote__author span {
-  display: block; font-family: var(--font-mono); font-size: 0.68rem;
-  letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-faint); margin-top: 4px;
+.quote__author {
+  margin-top: auto; font-family: var(--font-mono); font-size: 0.68rem;
+  letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-faint);
 }
 .quotes__more { display: inline-block; margin-top: 28px; }
 
