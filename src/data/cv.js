@@ -351,8 +351,8 @@ export const certifications = [
   },
   {
     title: {
-      en: 'Second place — internal hackathon, manufacturing project (2023)',
-      es: 'Segundo lugar — hackathon interno, proyecto de manufactura (2023)',
+      en: 'Second place — internal hackathon, reverse logistics platform for manufacturing (2023)',
+      es: 'Segundo lugar — hackathon interno, plataforma de logística inversa para manufactura (2023)',
     },
     org: 'Zebrands',
   },
