@@ -22,12 +22,12 @@ export const profile = {
     en: [
       'I have spent six years in backend, but I started writing C++ firmware for biometric devices used by Colombian government entities. Coming from hardware left me a useful obsession: assume everything fails — the network, the provider, the device — and design for that.',
       'At Zebrands I built the services that move logistics for México and Brasil. My job was that a shipping label still got created when FedEx took eight seconds to answer, that a queue did not jam in the middle of Buen Fin, and that when something broke it showed up on a dashboard before a customer reported it.',
-      'I work mainly in Python, and for the past year with Claude Code and Cursor inside the engineering cycle — not to write code for me, but to explore designs, document decisions as ADRs and debug faster. I would rather ship a simple architecture someone else can maintain than an elegant one only I understand.',
+      'I work mainly in Python, and for the past year with Claude Code and Cursor to plan, implement and debug faster. I review every change before it ships. I would rather ship a simple architecture someone else can maintain than an elegant one only I understand.',
     ],
     es: [
       'Llevo seis años en backend, pero empecé escribiendo firmware en C++ para dispositivos biométricos de entidades del Estado colombiano. Venir del hardware me dejó una obsesión útil: asumir que todo falla —la red, el proveedor, el dispositivo— y diseñar para eso.',
       'En Zebrands construí los servicios que mueven la logística de México y Brasil. Mi trabajo era que una guía se generara aunque FedEx tardara ocho segundos en responder, que una cola no se atorara en pleno Buen Fin y que cuando algo se rompía se viera en un tablero antes de que lo reportara un cliente.',
-      'Trabajo sobre todo con Python, y desde hace un año con Claude Code y Cursor dentro del ciclo de ingeniería: no para que escriban el código por mí, sino para explorar diseños, documentar decisiones en ADRs y depurar más rápido. Prefiero una arquitectura simple que otro pueda mantener antes que una elegante que sólo yo entienda.',
+      'Trabajo sobre todo con Python, y desde hace un año con Claude Code y Cursor para planear, implementar y depurar más rápido. Reviso cada cambio antes de publicarlo. Prefiero una arquitectura simple que otro pueda mantener antes que una elegante que sólo yo entienda.',
     ],
   },
 }
@@ -138,7 +138,7 @@ export const cases = [
         'El gestor de reseñas reemplazó trabajo manual recurrente',
       ],
     },
-    tags: ['FastAPI', 'Flask', 'GraphQL', 'Grafana', 'Prometheus'],
+    tags: ['FastAPI', 'Flask', 'GraphQL', 'Grafana'],
   },
 ]
 
@@ -212,7 +212,7 @@ export const stages = [
     stage: { en: 'Quality & observability', es: 'Calidad y observabilidad' },
     tone: 'acid',
     note: { en: 'Testing, monitoring, AI tooling', es: 'Pruebas, monitoreo, herramientas de IA' },
-    skills: ['Pytest', 'Jest', 'Grafana', 'Prometheus', 'Loki', 'Claude Code / Cursor'],
+    skills: ['Pytest', 'Jest', 'Grafana', 'Claude Code / Cursor'],
     core: ['Pytest', 'Grafana'],
   },
 ]
@@ -232,8 +232,8 @@ export const experience = [
         'System stability: helped build a scalable authentication system (33,000+ new users/year) and an internal reviews manager that replaced recurring manual work.',
         'Performance: optimized high-traffic APIs with FastAPI and Flask, using Celery and RabbitMQ for heavy asynchronous workloads during peak events like Buen Fin.',
         'AI-enhanced workflow: integrated Claude Code into the engineering cycle for rapid prototyping, automated documentation (ADRs) and system design, reducing planning time and accelerating delivery.',
-        'Designed and optimized PostgreSQL, MariaDB and MongoDB databases; containerized services with Docker and deployed them with ArgoCD.',
-        'Improved observability with Grafana, Prometheus and Loki, and built automated tests with Pytest and Jest.',
+        'Designed PostgreSQL, MariaDB and MongoDB databases and improved slow queries with Claude Code; containerized services with Docker and deployed them with ArgoCD.',
+        'Used Grafana logs and alerts to find errors and slow endpoints, and built automated tests with Pytest and Jest.',
         'Worked on business logic and planning tools in Palantir Foundry to support B2B operations.',
       ],
       es: [
@@ -243,8 +243,8 @@ export const experience = [
         'Estabilidad del sistema: participé en un sistema de autenticación escalable (33,000+ usuarios nuevos/año) y en un gestor interno de reseñas que reemplazó trabajo manual recurrente.',
         'Rendimiento: optimicé APIs de alto tráfico con FastAPI y Flask, usando Celery y RabbitMQ para cargas asíncronas pesadas en picos como el Buen Fin.',
         'Flujo asistido por IA: integré Claude Code al ciclo de ingeniería para prototipado rápido, documentación automatizada (ADRs) y diseño de sistemas, reduciendo el tiempo de planeación y acelerando la entrega.',
-        'Diseñé y optimicé bases de datos PostgreSQL, MariaDB y MongoDB; contenericé servicios con Docker y los desplegué con ArgoCD.',
-        'Mejoré la observabilidad con Grafana, Prometheus y Loki, y construí pruebas automatizadas con Pytest y Jest.',
+        'Diseñé bases de datos PostgreSQL, MariaDB y MongoDB y mejoré consultas lentas con Claude Code; contenericé servicios con Docker y los desplegué con ArgoCD.',
+        'Usé los logs y alertas de Grafana para encontrar errores y endpoints lentos, y construí pruebas automatizadas con Pytest y Jest.',
         'Trabajé en lógica de negocio y herramientas de planeación en Palantir Foundry para soportar operaciones B2B.',
       ],
     },
@@ -279,12 +279,12 @@ export const experience = [
     bullets: {
       en: [
         'Built backend functionality with Django and Django REST Framework for fintech and healthcare (Watoko).',
-        'Winner of Avaya’s CPaaS Hackathon with a virtual wallet solution.',
+        'Part of the winning team at Avaya’s CPaaS Hackathon, with a virtual wallet solution.',
         'Implemented asynchronous processing with Celery and RabbitMQ, and maintained PostgreSQL databases.',
       ],
       es: [
         'Construí funcionalidad backend con Django y Django REST Framework para fintech y salud (Watoko).',
-        'Ganadora del Hackathon CPaaS de Avaya con una solución de billetera virtual.',
+        'Parte del equipo ganador del Hackathon CPaaS de Avaya, con una solución de billetera virtual.',
         'Implementé procesamiento asíncrono con Celery y RabbitMQ, y mantuve bases de datos PostgreSQL.',
       ],
     },
@@ -344,10 +344,17 @@ export const education = [
 export const certifications = [
   {
     title: {
-      en: 'Winner — Avaya CPaaS Hackathon (virtual wallet solution)',
-      es: 'Ganadora — Hackathon CPaaS de Avaya (billetera virtual)',
+      en: 'Winning team — Avaya CPaaS Hackathon (virtual wallet solution)',
+      es: 'Equipo ganador — Hackathon CPaaS de Avaya (billetera virtual)',
     },
     org: 'Avaya',
+  },
+  {
+    title: {
+      en: 'Second place — internal hackathon, manufacturing project (2023)',
+      es: 'Segundo lugar — hackathon interno, proyecto de manufactura (2023)',
+    },
+    org: 'Zebrands',
   },
   {
     title: {

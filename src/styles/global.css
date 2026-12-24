@@ -367,7 +367,7 @@ section { position: relative; padding: 110px 0; }
 .stage-card:hover { transform: translateY(-4px); border-color: var(--line-strong); }
 .stage-card:hover::after { opacity: 0.32; }
 
-.stage-card__head { display: flex; align-items: baseline; justify-content: space-between; gap: 14px; margin-bottom: 20px; }
+.stage-card__head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 14px; margin-bottom: 20px; }
 .stage-card__name { font-family: var(--font-display); font-size: 1.35rem; text-transform: uppercase; letter-spacing: -0.01em; }
 .stage-card__note { font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-faint); }
 
@@ -457,7 +457,7 @@ section { position: relative; padding: 110px 0; }
 }
 .contact__title {
   font-family: var(--font-display);
-  font-size: clamp(2.2rem, 7vw, 4.4rem); line-height: 0.92;
+  font-size: clamp(1.6rem, 7vw, 4.4rem); line-height: 0.92;
   text-transform: uppercase; letter-spacing: -0.025em;
   margin: 18px 0 18px;
 }
