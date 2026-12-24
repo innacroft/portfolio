@@ -48,11 +48,6 @@ export const ui = {
     titleA: { en: 'From firmware to', es: 'De firmware a' },
     titleB: { en: 'distributed systems', es: 'sistemas distribuidos' },
     languages: { en: 'Languages', es: 'Idiomas' },
-    currently: { en: 'Currently', es: 'Actualmente' },
-    currentlyText: {
-      en: 'Backend Engineer at Zebrands, building the services and data pipelines behind retail and logistics operations in México and Brasil.',
-      es: 'Backend Engineer en Zebrands, construyendo los servicios y pipelines de datos que sostienen la operación de retail y logística en México y Brasil.',
-    },
   },
 
   stack: {
@@ -70,8 +65,8 @@ export const ui = {
     titleA: { en: 'Where I have', es: 'Dónde he' },
     titleB: { en: 'worked', es: 'trabajado' },
     lead: {
-      en: 'Five-plus years across retail, logistics, fintech and embedded systems. Click a role to see the details.',
-      es: 'Más de cinco años en retail, logística, fintech y sistemas embebidos. Haz clic en un cargo para ver el detalle.',
+      en: 'Six-plus years in backend for retail, logistics and fintech, and embedded systems before that. Click a role to see the details.',
+      es: 'Más de seis años en backend para retail, logística y fintech, y antes en sistemas embebidos. Haz clic en un cargo para ver el detalle.',
     },
     current: { en: 'Current', es: 'Actual' },
   },

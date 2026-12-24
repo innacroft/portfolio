@@ -41,11 +41,6 @@ export default function About() {
                   </div>
                 </div>
               ))}
-
-              <h4 style={{ marginTop: 30 }}>{t(ui.about.currently)}</h4>
-              <p style={{ color: 'var(--text-dim)', fontSize: '0.94rem' }}>
-                {t(ui.about.currentlyText)}
-              </p>
             </div>
           </Reveal>
         </div>

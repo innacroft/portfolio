@@ -11,8 +11,8 @@ export const profile = {
     es: ['Python', 'APIs', 'Arquitectura', 'Fintech', 'Retail'],
   },
   headline: {
-    en: 'Backend Engineer — 5+ years building scalable APIs and optimizing critical systems for retail, logistics and fintech.',
-    es: 'Backend Engineer — más de 5 años construyendo APIs escalables y optimizando sistemas críticos para retail, logística y fintech.',
+    en: 'Backend Engineer — 6+ years building scalable APIs and optimizing critical systems for retail, logistics and fintech.',
+    es: 'Backend Engineer — más de 6 años construyendo APIs escalables y optimizando sistemas críticos para retail, logística y fintech.',
   },
   location: { en: 'Bogotá, Colombia', es: 'Bogotá, Colombia' },
   email: 'innarov@hotmail.com',
@@ -20,14 +20,14 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/ingrid-natalia-rodríguez-ovalle-661709120/',
   summary: {
     en: [
-      'I have spent five years in backend, but I started writing C++ firmware for biometric devices used by Colombian government entities. Coming from hardware left me a useful obsession: assume everything fails — the network, the provider, the device — and design for that.',
+      'I have spent six years in backend, but I started writing C++ firmware for biometric devices used by Colombian government entities. Coming from hardware left me a useful obsession: assume everything fails — the network, the provider, the device — and design for that.',
       'At Zebrands I built the services that move logistics for México and Brasil. My job was that a shipping label still got created when FedEx took eight seconds to answer, that a queue did not jam in the middle of Buen Fin, and that when something broke it showed up on a dashboard before a customer reported it.',
-      'I work in Python and TypeScript, and for the past year with Claude Code and Cursor inside the engineering cycle — not to write code for me, but to explore designs, document decisions as ADRs and debug faster. I would rather ship a simple architecture someone else can maintain than an elegant one only I understand.',
+      'I work mainly in Python, and for the past year with Claude Code and Cursor inside the engineering cycle — not to write code for me, but to explore designs, document decisions as ADRs and debug faster. I would rather ship a simple architecture someone else can maintain than an elegant one only I understand.',
     ],
     es: [
-      'Llevo cinco años en backend, pero empecé escribiendo firmware en C++ para dispositivos biométricos de entidades del Estado colombiano. Venir del hardware me dejó una obsesión útil: asumir que todo falla —la red, el proveedor, el dispositivo— y diseñar para eso.',
+      'Llevo seis años en backend, pero empecé escribiendo firmware en C++ para dispositivos biométricos de entidades del Estado colombiano. Venir del hardware me dejó una obsesión útil: asumir que todo falla —la red, el proveedor, el dispositivo— y diseñar para eso.',
       'En Zebrands construí los servicios que mueven la logística de México y Brasil. Mi trabajo era que una guía se generara aunque FedEx tardara ocho segundos en responder, que una cola no se atorara en pleno Buen Fin y que cuando algo se rompía se viera en un tablero antes de que lo reportara un cliente.',
-      'Trabajo con Python y TypeScript, y desde hace un año con Claude Code y Cursor dentro del ciclo de ingeniería: no para que escriban el código por mí, sino para explorar diseños, documentar decisiones en ADRs y depurar más rápido. Prefiero una arquitectura simple que otro pueda mantener antes que una elegante que sólo yo entienda.',
+      'Trabajo sobre todo con Python, y desde hace un año con Claude Code y Cursor dentro del ciclo de ingeniería: no para que escriban el código por mí, sino para explorar diseños, documentar decisiones en ADRs y depurar más rápido. Prefiero una arquitectura simple que otro pueda mantener antes que una elegante que sólo yo entienda.',
     ],
   },
 }
@@ -63,8 +63,8 @@ export const cases = [
     title: { en: 'Carrier API integration lead', es: 'Líder de integración con paqueterías' },
     tone: 'cyan',
     body: {
-      en: 'Led the API integration of logistics providers across México and Brasil — FedEx, Estafeta, J&T Express and others — behind a single internal interface. Label generation, tracking and pickup stopped being manual work.',
-      es: 'Lideré la integración de las APIs de paqueterías en México y Brasil —FedEx, Estafeta, J&T Express y otras— detrás de una sola interfaz interna. La generación de guías, el rastreo y las recolecciones dejaron de ser trabajo manual.',
+      en: 'Led the microservice that integrates logistics providers across México and Brasil — FedEx, Estafeta, TNT, JAMEF and others — behind a single internal interface. Label generation, tracking and pickup stopped being manual work.',
+      es: 'Lideré el microservicio que integra las paqueterías de México y Brasil —FedEx, Estafeta, TNT, JAMEF y otras— detrás de una sola interfaz interna. La generación de guías, el rastreo y las recolecciones dejaron de ser trabajo manual.',
     },
     impact: {
       en: [
@@ -86,8 +86,8 @@ export const cases = [
     title: { en: 'Order promising for retail', es: 'Promesa de órdenes para retail' },
     tone: 'acid',
     body: {
-      en: 'Design and implementation of the order-promising system for retail customers in Palantir Foundry, plus visual tools to control manufacturing plans.',
-      es: 'Diseño e implementación del sistema de promesa de órdenes para clientes retail en Palantir Foundry, y herramientas gráficas para controlar los planes de manufactura.',
+      en: 'Worked on the order-promising system for retail customers in Palantir Foundry, and built visual tools to control manufacturing plans with Claude Code.',
+      es: 'Trabajé en el sistema de promesa de órdenes para clientes retail en Palantir Foundry, y construí con Claude Code herramientas gráficas para controlar los planes de manufactura.',
     },
     impact: {
       en: [
@@ -138,7 +138,7 @@ export const cases = [
         'El gestor de reseñas reemplazó trabajo manual recurrente',
       ],
     },
-    tags: ['FastAPI', 'Flask', 'Kubernetes', 'Grafana', 'Prometheus'],
+    tags: ['FastAPI', 'Flask', 'GraphQL', 'Grafana', 'Prometheus'],
   },
 ]
 
@@ -204,8 +204,8 @@ export const stages = [
     stage: { en: 'Async & infrastructure', es: 'Asincronía e infraestructura' },
     tone: 'violet',
     note: { en: 'Ship & scale', es: 'Desplegar y escalar' },
-    skills: ['Celery', 'RabbitMQ', 'Docker', 'Kubernetes', 'ArgoCD', 'AWS · Lambda · S3 · SQS · DynamoDB'],
-    core: ['Celery', 'RabbitMQ', 'Kubernetes'],
+    skills: ['Celery', 'RabbitMQ', 'Docker', 'GitHub Actions'],
+    core: ['Celery', 'RabbitMQ'],
   },
   {
     id: 'ops',
@@ -223,27 +223,29 @@ export const experience = [
     role: { en: 'Backend Engineer', es: 'Backend Engineer' },
     period: { en: 'Oct 2021 — Dec 2026', es: 'Oct 2021 — Dic 2026' },
     year: '2021',
-    tags: ['Python', 'FastAPI', 'TypeScript', 'Kubernetes', 'Palantir Foundry'],
+    tags: ['Python', 'FastAPI', 'PostgreSQL', 'RabbitMQ', 'Palantir Foundry'],
     bullets: {
       en: [
-        'Logistics integration lead: led the API integration of carriers for México and Brasil (FedEx, Estafeta, J&T Express and others), automating 18,500+ packages/year, cutting manual errors by 40% and removing ≈ 420 manual work hours/month in Brasil during the first six months.',
+        'Logistics integration lead: led the carrier integration microservice for México and Brasil (FedEx, Estafeta, TNT, JAMEF and others), automating 18,500+ packages/year, cutting manual errors by 40% and removing ≈ 420 manual work hours/month in Brasil during the first six months.',
+        'Promotions and coupons: main author of the coupon service and most discount calculations for store and web sales, with FastAPI and PostgreSQL.',
         'E-commerce innovation: developed a 3D planner integrated with Planner Studio, live and converting within 13 days of launch and reaching 45,000+ cart additions in a year.',
         'System stability: helped build a scalable authentication system (33,000+ new users/year) and an internal reviews manager that replaced recurring manual work.',
         'Performance: optimized high-traffic APIs with FastAPI and Flask, using Celery and RabbitMQ for heavy asynchronous workloads during peak events like Buen Fin.',
         'AI-enhanced workflow: integrated Claude Code into the engineering cycle for rapid prototyping, automated documentation (ADRs) and system design, reducing planning time and accelerating delivery.',
-        'Designed and optimized PostgreSQL, MariaDB and MongoDB databases; containerized services with Docker and deployed through Kubernetes and ArgoCD.',
+        'Designed and optimized PostgreSQL, MariaDB and MongoDB databases; containerized services with Docker and deployed them with ArgoCD.',
         'Improved observability with Grafana, Prometheus and Loki, and built automated tests with Pytest and Jest.',
-        'Designed data pipelines, datasets and business logic in Palantir Foundry to support B2B operations.',
+        'Worked on business logic and planning tools in Palantir Foundry to support B2B operations.',
       ],
       es: [
-        'Líder de integración logística: dirigí la integración de las APIs de paqueterías para México y Brasil (FedEx, Estafeta, J&T Express y otras), automatizando más de 18,500 paquetes/año, reduciendo 40% los errores manuales y eliminando ≈ 420 horas de trabajo manual/mes en Brasil durante los primeros seis meses.',
+        'Líder de integración logística: lideré el microservicio de integración con paqueterías para México y Brasil (FedEx, Estafeta, TNT, JAMEF y otras), automatizando más de 18,500 paquetes/año, reduciendo 40% los errores manuales y eliminando ≈ 420 horas de trabajo manual/mes en Brasil durante los primeros seis meses.',
+        'Promociones y cupones: autora principal del servicio de cupones y de la mayoría de los cálculos de descuento para ventas en tienda y web, con FastAPI y PostgreSQL.',
         'Innovación en e-commerce: desarrollé un planificador 3D integrado con Planner Studio, en producción y convirtiendo a los 13 días del lanzamiento, con más de 45,000 adiciones al carrito en un año.',
         'Estabilidad del sistema: participé en un sistema de autenticación escalable (33,000+ usuarios nuevos/año) y en un gestor interno de reseñas que reemplazó trabajo manual recurrente.',
         'Rendimiento: optimicé APIs de alto tráfico con FastAPI y Flask, usando Celery y RabbitMQ para cargas asíncronas pesadas en picos como el Buen Fin.',
         'Flujo asistido por IA: integré Claude Code al ciclo de ingeniería para prototipado rápido, documentación automatizada (ADRs) y diseño de sistemas, reduciendo el tiempo de planeación y acelerando la entrega.',
-        'Diseñé y optimicé bases de datos PostgreSQL, MariaDB y MongoDB; contenericé servicios con Docker y desplegué con Kubernetes y ArgoCD.',
+        'Diseñé y optimicé bases de datos PostgreSQL, MariaDB y MongoDB; contenericé servicios con Docker y los desplegué con ArgoCD.',
         'Mejoré la observabilidad con Grafana, Prometheus y Loki, y construí pruebas automatizadas con Pytest y Jest.',
-        'Diseñé pipelines de datos, datasets y lógica de negocio en Palantir Foundry para soportar operaciones B2B.',
+        'Trabajé en lógica de negocio y herramientas de planeación en Palantir Foundry para soportar operaciones B2B.',
       ],
     },
   },
@@ -252,19 +254,19 @@ export const experience = [
     role: { en: 'Backend Engineer', es: 'Backend Engineer' },
     period: { en: 'Feb 2021 — Oct 2021', es: 'Feb 2021 — Oct 2021' },
     year: '2021',
-    tags: ['Django', 'AWS', 'Fintech', 'BEES · AB InBev'],
+    tags: ['Django', 'PostgreSQL', 'Fintech', 'BEES · AB InBev'],
     bullets: {
       en: [
-        'Developed backend features for BEES (AB InBev), focusing on credit processing and financial operations for small businesses.',
+        'Developed the lending microservice used by BEES (AB InBev), focusing on credit processing and financial operations for small businesses.',
         'Implemented core business logic for credit verification and internal financial reporting.',
         'Ensured system reliability through unit testing and reproducible Docker environments.',
-        'Worked with AWS Lambda, Amazon S3, Amazon SQS and DynamoDB; managed PostgreSQL databases.',
+        'Managed PostgreSQL databases and worked with services running on AWS.',
       ],
       es: [
-        'Desarrollé funcionalidades backend para BEES (AB InBev), enfocadas en procesamiento de crédito y operaciones financieras para pequeños negocios.',
+        'Desarrollé el microservicio de préstamos que usaba BEES (AB InBev), enfocado en procesamiento de crédito y operaciones financieras para pequeños negocios.',
         'Implementé la lógica de negocio para verificación de crédito y reportes financieros internos.',
         'Garanticé la confiabilidad del sistema con pruebas unitarias y entornos Docker reproducibles.',
-        'Trabajé con AWS Lambda, Amazon S3, Amazon SQS y DynamoDB; administré bases de datos PostgreSQL.',
+        'Administré bases de datos PostgreSQL y trabajé con servicios que corrían en AWS.',
       ],
     },
   },
@@ -321,7 +323,6 @@ export const apis = [
   { name: 'FedEx', url: 'https://developer.fedex.com', logo: './logos/fedex.png', linkLabel: { en: 'Developer portal', es: 'Portal de desarrolladores' } },
   { name: 'Estafeta', url: 'https://wscatalogportal.estafeta.com/', logo: './logos/estafeta.svg', linkLabel: { en: 'API docs', es: 'Documentación de API' } },
   { name: 'Platinum Log', url: 'https://www.tpl.com.br/', logo: './logos/platinum.png', linkLabel: { en: 'Official site', es: 'Sitio oficial' } },
-  { name: 'J&T Express', url: 'https://www.jtexpress.mx/', wordmark: 'J&T Express', linkLabel: { en: 'Official site', es: 'Sitio oficial' } },
   { name: 'Yotpo', url: 'https://apidocs.yotpo.com/', logo: './logos/yotpo.svg', linkLabel: { en: 'API docs', es: 'Documentación de API' } },
   { name: 'Twilio', url: 'https://www.twilio.com/docs', logo: './logos/twilio.svg', linkLabel: { en: 'Developer docs', es: 'Documentación técnica' } },
   { name: 'Pandi Web', url: 'https://pandiweb.dk/', wordmark: 'Pandi Web', linkLabel: { en: 'Official site', es: 'Sitio oficial' } },
@@ -375,10 +376,15 @@ export const languages = [
     },
     value: 80,
   },
+  {
+    name: { en: 'German', es: 'Alemán' },
+    level: { en: 'Elementary (A2)', es: 'Básico (A2)' },
+    value: 30,
+  },
 ]
 
 export const marquee = [
-  'Python', 'FastAPI', 'Microservices', 'Kubernetes', 'PostgreSQL', 'Celery',
+  'Python', 'FastAPI', 'Microservices', 'PostgreSQL', 'Celery',
   'RabbitMQ', 'Docker', 'TypeScript', 'Palantir Foundry', 'Grafana', 'ArgoCD',
   'Clean Architecture', 'AI-Assisted Development',
 ]
