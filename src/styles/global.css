@@ -266,6 +266,8 @@ section { position: relative; padding: 110px 0; }
   text-transform: uppercase;
 }
 .hero__name span { display: block; }
+/* el degradado solo pinta la caja: sin este espacio se corta la tilde de la Í */
+.hero__name .gradient-text { padding-top: 0.22em; margin-top: -0.04em; }
 .hero__name .outline {
   color: transparent;
   -webkit-text-stroke: 2px rgba(255, 255, 255, 0.34);
