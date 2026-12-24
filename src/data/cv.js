@@ -344,8 +344,8 @@ export const education = [
 export const certifications = [
   {
     title: {
-      en: 'Winning team — Avaya CPaaS Hackathon (virtual wallet solution)',
-      es: 'Equipo ganador — Hackathon CPaaS de Avaya (billetera virtual)',
+      en: 'Winning team — Avaya CPaaS Hackathon, virtual wallet solution (2020)',
+      es: 'Equipo ganador — Hackathon CPaaS de Avaya, billetera virtual (2020)',
     },
     org: 'Avaya',
   },
