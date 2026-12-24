@@ -38,7 +38,6 @@ export const ui = {
       en: 'Excerpts from LinkedIn recommendations by people who supervised my work at Zebrands.',
       es: 'Extractos de recomendaciones en LinkedIn de personas que supervisaron mi trabajo en Zebrands.',
     },
-    relation: { en: 'Direct manager at Zebrands', es: 'Supervisor directo en Zebrands' },
     translated: { en: 'Translated from Spanish', es: '' },
     readAll: { en: 'Read them on LinkedIn', es: 'Léelas completas en LinkedIn' },
   },
