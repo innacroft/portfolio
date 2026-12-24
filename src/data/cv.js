@@ -21,12 +21,12 @@ export const profile = {
   summary: {
     en: [
       'I have spent five years in backend, but I started writing C++ firmware for biometric devices used by Colombian government entities. Coming from hardware left me a useful obsession: assume everything fails — the network, the provider, the device — and design for that.',
-      'At Zebrands I build the services that move logistics for México and Brasil. My job is that a shipping label still gets created when FedEx takes eight seconds to answer, that a queue does not jam in the middle of Buen Fin, and that when something breaks it shows up on a dashboard before a customer reports it.',
+      'At Zebrands I built the services that move logistics for México and Brasil. My job was that a shipping label still got created when FedEx took eight seconds to answer, that a queue did not jam in the middle of Buen Fin, and that when something broke it showed up on a dashboard before a customer reported it.',
       'I work in Python and TypeScript, and for the past year with Claude Code and Cursor inside the engineering cycle — not to write code for me, but to explore designs, document decisions as ADRs and debug faster. I would rather ship a simple architecture someone else can maintain than an elegant one only I understand.',
     ],
     es: [
       'Llevo cinco años en backend, pero empecé escribiendo firmware en C++ para dispositivos biométricos de entidades del Estado colombiano. Venir del hardware me dejó una obsesión útil: asumir que todo falla —la red, el proveedor, el dispositivo— y diseñar para eso.',
-      'En Zebrands construyo los servicios que mueven la logística de México y Brasil. Mi trabajo es que una guía se genere aunque FedEx tarde ocho segundos en responder, que una cola no se atore en pleno Buen Fin y que cuando algo se rompe se vea en un tablero antes de que lo reporte un cliente.',
+      'En Zebrands construí los servicios que mueven la logística de México y Brasil. Mi trabajo era que una guía se generara aunque FedEx tardara ocho segundos en responder, que una cola no se atorara en pleno Buen Fin y que cuando algo se rompía se viera en un tablero antes de que lo reportara un cliente.',
       'Trabajo con Python y TypeScript, y desde hace un año con Claude Code y Cursor dentro del ciclo de ingeniería: no para que escriban el código por mí, sino para explorar diseños, documentar decisiones en ADRs y depurar más rápido. Prefiero una arquitectura simple que otro pueda mantener antes que una elegante que sólo yo entienda.',
     ],
   },
@@ -221,9 +221,8 @@ export const experience = [
   {
     company: 'Zebrands',
     role: { en: 'Backend Engineer', es: 'Backend Engineer' },
-    period: { en: 'Oct 2021 — Present', es: 'Oct 2021 — Actualidad' },
+    period: { en: 'Oct 2021 — Dec 2026', es: 'Oct 2021 — Dic 2026' },
     year: '2021',
-    current: true,
     tags: ['Python', 'FastAPI', 'TypeScript', 'Kubernetes', 'Palantir Foundry'],
     bullets: {
       en: [
@@ -371,8 +370,8 @@ export const languages = [
   {
     name: { en: 'English', es: 'Inglés' },
     level: {
-      en: 'Professional working proficiency (B1)',
-      es: 'Competencia profesional (B1)',
+      en: 'Professional working proficiency (B2)',
+      es: 'Competencia profesional (B2)',
     },
     value: 80,
   },
